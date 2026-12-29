@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informativa sulla Privacy – RuiQuiz</title>
+    <style>
+        :root {
+            --bg: #f5f7fb;
+            --card: #ffffff;
+            --text: #1f2937;
+            --muted: #6b7280;
+            --primary: #4f46e5;
+            --border: #e5e7eb;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 24px 16px 48px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+        }
+        main {
+            max-width: 760px;
+            margin: 0 auto;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 32px 28px;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+        }
+        h1 { margin: 0 0 6px; font-size: 1.75rem; color: var(--primary); }
+        .updated { margin: 0 0 24px; color: var(--muted); font-size: 0.92rem; }
+        h2 { margin: 26px 0 8px; font-size: 1.15rem; }
+        p, li { font-size: 0.98rem; margin: 0 0 10px; }
+        ul { padding-left: 20px; margin: 0 0 12px; }
+        a { color: var(--primary); }
+        .badge {
+            display: inline-block;
+            background: #eef2ff;
+            color: var(--primary);
+            padding: 6px 12px;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="badge">RuiQuiz – Android App</div>
+        <h1>Informativa sulla Privacy</h1>
+        <p class="updated">Ultimo aggiornamento: 29 dicembre 2026</p>
+
+        <p>La presente informativa descrive come l'applicazione mobile <strong>RuiQuiz</strong> tratta le informazioni degli utenti, nel rispetto del Regolamento (UE) 2016/679 (GDPR) e delle norme di Google Play.</p>
+
+        <h2>1. Raccolta e trattamento dei dati personali</h2>
+        <p><strong>RuiQuiz non raccoglie, non trasmette e non condivide alcun dato personale con server esterni o terze parti.</strong></p>
+        <ul>
+            <li>Non è richiesta alcuna registrazione o creazione di account.</li>
+            <li>Non sono presenti pubblicità (nessun SDK pubblicitario).</li>
+            <li>Non sono presenti sistemi di tracciamento o analytics di terze parti.</li>
+            <li>Non vengono venduti o ceduti dati a terzi.</li>
+        </ul>
+
+        <h2>2. Dati salvati localmente sul dispositivo</h2>
+        <p>Tutti i dati generati durante l'utilizzo dell'app restano esclusivamente nella memoria locale del dispositivo dell'utente (<code>localStorage</code>):</p>
+        <ul>
+            <li>risposte date, statistiche, cronologia simulazioni e segnalibri;</li>
+            <li>progressi di ripasso spaziato (SRS), obiettivo giornaliero e serie (streak);</li>
+            <li>preferenze grafiche (tema, dimensione testo) e orario dei promemoria di studio.</li>
+        </ul>
+        <p>L'eventuale esportazione/importazione del backup avviene in formato JSON su iniziativa diretta dell'utente tramite le funzioni di sistema del dispositivo.</p>
+
+        <h2>3. Permessi del dispositivo</h2>
+        <ul>
+            <li><strong>Notifiche (<code>POST_NOTIFICATIONS</code>):</strong> facoltativo, richiesto solo se l'utente attiva i promemoria giornalieri di studio. Le notifiche vengono pianificate localmente sul dispositivo senza server push esterni.</li>
+            <li><strong>Rete:</strong> l'app funziona interamente offline. Non invia dati in rete.</li>
+        </ul>
+
+        <h2>4. Conservazione ed eliminazione dei dati</h2>
+        <p>Poiché i dati sono salvati solo sul dispositivo, l'utente può eliminarli in qualsiasi momento tramite <strong>Impostazioni &rarr; Reset Progressi</strong> all'interno dell'app oppure disinstallando l'applicazione.</p>
+
+        <h2>5. Disclaimer di non affiliazione</h2>
+        <p><strong>RuiQuiz</strong> è un'applicazione indipendente a scopo educativo e <strong>non è affiliata, sponsorizzata né approvata dall'IVASS</strong> (Istituto per la Vigilanza sulle Assicurazioni) né da altri enti pubblici. I quesiti provengono dal database pubblico ufficiale per la prova di idoneità RUI pubblicato sul sito istituzionale <code>ivass.it</code>.</p>
+
+        <h2>6. Minori</h2>
+        <p>L'app è rivolta principalmente a candidati adulti che preparano la prova di idoneità per intermediari assicurativi e riassicurativi. Non raccoglie dati personali né di minori né di adulti.</p>
+
+        <h2>7. Contatti</h2>
+        <p>Per domande o richieste relative alla presente informativa sulla privacy è possibile scrivere a: <a href="mailto:ruiquiz.app@gmail.com">ruiquiz.app@gmail.com</a>.</p>
+    </main>
+</body>
+</html>
